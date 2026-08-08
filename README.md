@@ -1,6 +1,6 @@
 # Hi, I'm Yamini 👋
 
-I build LLM applications and agentic AI systems.
+I build production ready LLM applications and agentic AI systems.
 
 ## What I'm working on
 - 🤖 Real-time AI agents with multimodal capabilities
@@ -13,10 +13,13 @@ I build LLM applications and agentic AI systems.
 | [Vision Agent](https://github.com/Yamini26284/Vision-Agent) | Real-time AI interviewer with body language detection |
 | [LinkedIn Post Generator](https://github.com/Yamini26284/Linkedin-Post-Generator) | LLM-powered content generator, live demo available |
 | [Context Excavator](https://github.com/Yamini26284/Context-Excavator) | Reduces LLM token usage 40-50% via semantic code filtering |
-| [Cross Lens](https://github.com/Yamini26284/cross_lens) | Advanced RAG system |
+| [Cross Lens](https://github.com/Yamini26284/cross_lens) | Adverserial RAG system |
+| [Coffee Barista Agent](https://github.com/Yamini26284/coffee-barista-agent) | AI assistant recommending personalized coffee orders using RAG, deployed on Cloud Run |
 
 ## Stack
-Python · LangChain · FastAPI · Gemini · YOLO · Vector DBs · Streamlit
+Python · LLMs (OpenAI, Anthropic, Groq, Gemini) · LangChain · LangGraph · 
+RAG Systems · Agentic AI · Vector Databases (Pinecone, ChromaDB, FAISS) · 
+FastAPI · Streamlit · Docker · YOLO · Git · PostgreSQL
 
 📫 yamini26284@gmail.com
 Linkedin : https://www.linkedin.com/in/yamini26284/
