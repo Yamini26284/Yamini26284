@@ -11,7 +11,7 @@ I build production ready LLM applications and agentic AI systems.
 | Project | What it does |
 |---|---|
 | [Vision Agent](https://github.com/Yamini26284/Vision-Agent) | Real-time AI interviewer with body language detection |
-| [LinkedIn Post Generator](https://github.com/Yamini26284/Linkedin-Post-Generator) | LLM-powered content generator, live demo available |
+| [RAG - LangGraph](https://github.com/Yamini26284/rag-langGraph) | A RAG backend built to never bluff, every answer traced to a real source, or refused outright |
 | [Context Excavator](https://github.com/Yamini26284/Context-Excavator) | Reduces LLM token usage 40-50% via semantic code filtering |
 | [Cross Lens](https://github.com/Yamini26284/cross_lens) | Adverserial RAG system |
 | [Coffee Barista Agent](https://github.com/Yamini26284/coffee-barista-agent) | AI assistant recommending personalized coffee orders using RAG, deployed on Cloud Run |
