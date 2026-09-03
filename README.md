@@ -16,6 +16,7 @@ I build production ready LLM applications and agentic AI systems.
 | [Cross Lens](https://github.com/Yamini26284/cross_lens) | Adverserial RAG system |
 | [Coffee Barista Agent](https://github.com/Yamini26284/coffee-barista-agent) | AI assistant recommending personalized coffee orders using RAG, deployed on Cloud Run |
 | [Coffee-shop-agent](https://github.com/Yamini26284/coffee-shop-agent) | A personal AI agent built on Google Cloud Run |
+| [bigQuery-data-agent](https://github.com/Yamini26284/bigquery-data-agent) | AI agent built with ADK + Gemini that answers business questions using BigQuery data via MCP server, deployed on Cloud Run |
 ## Stack
 Python · LLMs (OpenAI, Anthropic, Groq, Gemini) · LangChain · LangGraph · 
 RAG Systems · Agentic AI · Vector Databases (Pinecone, ChromaDB, FAISS) · 
