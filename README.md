@@ -30,9 +30,9 @@ Built with FastAPI, LangGraph, and Pinecone. Grades its own retrieval confidence
 `Python` `FastAPI` `LangGraph` `Pinecone`
 
 ### [Context-Excavator](https://github.com/Yamini26284/Context-Excavator)
-A tool that reads an entire codebase and turns it into a clear, structured map, so getting help from an AI assistant on a bug takes one attempt instead of three.
+A command-line tool that turns a Python codebase into a compact outline of its files, internal imports, classes and functions. 
 
-Uses Python's AST module for static analysis, with a custom metric I designed (Context Leverage Factor) benchmarking a 92.3% reduction in representation size. Cuts debugging token usage from ~1,800 to 380 in head-to-head testing, powered by Groq's Llama 3.3 70B.
+An LLM uses the outline to investigate an error, then reads one suspect file in full. Across 5 open-source projects, the outline was 91% smaller than the code without comments and docstrings. This measures size, not answer quality.
 
 `Python` `AST` `Groq API`
 
